@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="10dp"
+    >
+    <TextView
+        android:id="@+id/addReportText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create report"
+        android:textSize="32dp"
+        android:textAlignment="center"
+        android:textColor="@color/green"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:layout_above="@+id/ctn"
+        />
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:id="@+id/ctn"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/capacityInputCtn"
+                android:layout_marginBottom="15dp"
+                android:orientation="vertical">
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Amount of waste collected: "
+                    android:background="@drawable/custom_input"
+                    android:padding="10dp"
+                    android:id="@+id/amountInput"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Your amount of waste collected must be a number"
+                    android:textColor="@color/red"
+                    android:textAlignment="center"
+                    android:id="@+id/amountInputError"
+                    android:visibility="gone"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/descriptionInputCtn"
+                android:layout_marginBottom="15dp"
+                android:layout_below="@+id/capacityInputCtn"
+                android:orientation="vertical">
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/descriptionInput"
+                    android:hint="Description"
+                    android:background="@drawable/custom_input"
+                    android:padding="30dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Your description must be between 10 to 20 characters"
+                    android:textColor="@color/red"
+                    android:textAlignment="center"
+                    android:id="@+id/descriptionInputError"
+                    android:visibility="gone"/>
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/buttonCtn"
+                android:orientation="horizontal"
+                android:layout_below="@id/descriptionInputCtn">
+                <Button
+                    android:layout_width="200dp"
+                    android:layout_height="wrap_content"
+                    android:text="Create report"
+                    android:textSize="20dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_weight="1"
+                    android:id="@+id/addReportBtn"/>
+                <ProgressBar
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/progressBar"
+                    android:visibility="gone"
+                    android:layout_weight="1"/>
+            </LinearLayout>
+        </RelativeLayout>
+
+</RelativeLayout>

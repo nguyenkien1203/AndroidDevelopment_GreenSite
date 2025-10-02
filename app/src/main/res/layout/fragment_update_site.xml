@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".UpdateSiteFragment">
+
+    <TextView
+        android:id="@+id/addSiteText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Update your site"
+        android:textSize="32dp"
+        android:textAlignment="center"
+        android:textColor="@color/green"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:layout_alignParentTop="true"
+        />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/addSiteText">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+
+                android:layout_marginBottom="15dp"
+                android:id="@+id/nameInputCtn">
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Name"
+                    android:padding="10dp"
+                    android:background="@drawable/custom_input"
+                    android:id="@+id/nameInput"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/red"
+                    android:text="Your name must be between 5 to 10 characters"
+                    android:textAlignment="center"
+                    android:visibility="gone"
+                    android:id="@+id/nameInputError"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/capacityInputCtn"
+                android:layout_marginBottom="15dp"
+                android:layout_below="@+id/nameInputCtn"
+                android:orientation="vertical">
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Max Capacity:"
+                    android:background="@drawable/custom_input"
+                    android:padding="10dp"
+                    android:id="@+id/capacityInput"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Your max capacity must be between 1 to 15"
+                    android:textColor="@color/red"
+                    android:textAlignment="center"
+                    android:id="@+id/capacityInputError"
+                    android:visibility="gone"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/descriptionInputCtn"
+                android:layout_marginBottom="15dp"
+                android:layout_below="@+id/capacityInputCtn"
+                android:orientation="vertical">
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/descriptionInput"
+                    android:hint="Description"
+                    android:background="@drawable/custom_input"
+                    android:padding="30dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Your description must be between 10 to 20 characters"
+                    android:textColor="@color/red"
+                    android:textAlignment="center"
+                    android:id="@+id/descriptionInputError"
+                    android:visibility="gone"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_below="@+id/descriptionInputCtn"
+                android:id="@+id/imageCtn"
+                >
+                <ImageView
+                    android:id="@+id/siteImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_alignParentTop="true"
+                    android:scaleType="fitXY"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/custom_input"
+                    android:src="@drawable/ic_add_photo" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Please choose an image!"
+                    android:textColor="@color/red"
+                    android:textAlignment="center"
+                    android:padding="5dp"
+                    android:visibility="gone"
+                    android:id="@+id/imageErrorMessage"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/addressCtn"
+                android:layout_below="@+id/imageCtn"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/addressTextView"/>
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/buttonCtn"
+                android:orientation="horizontal"
+                android:layout_below="@+id/addressCtn">
+                <Button
+                    android:layout_width="200dp"
+                    android:layout_height="wrap_content"
+                    android:text="Update site"
+                    android:textSize="20dp"
+                    android:layout_below="@id/addressCtn"
+                    android:layout_centerHorizontal="true"
+                    android:layout_weight="1"
+                    android:id="@+id/addSiteBtn"/>
+                <ProgressBar
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/progressBar"
+                    android:visibility="gone"
+                    android:layout_weight="1"/>
+            </LinearLayout>
+
+        </RelativeLayout>
+    </ScrollView>
+
+</LinearLayout>

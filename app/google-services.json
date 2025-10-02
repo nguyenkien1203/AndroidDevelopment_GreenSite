@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831230477564",
+    "project_id": "psychic-sensor-408117",
+    "storage_bucket": "psychic-sensor-408117.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831230477564:android:a01faa09fc2e107347c379",
+        "android_client_info": {
+          "package_name": "rmit.ad.assignmen2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJBt8RtbVA5QUQM6x13pJYK4vwblrWdIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

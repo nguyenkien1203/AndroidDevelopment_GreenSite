@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="10dp"
+    tools:context=".MySiteFragment">
+
+    <TextView
+        android:id="@+id/addSiteText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your site detail"
+        android:textSize="32dp"
+        android:textAlignment="center"
+        android:textColor="@color/green"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:layout_alignParentTop="true"
+        />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/addSiteText">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+
+                android:layout_marginBottom="15dp"
+
+                android:layout_alignParentTop="true"
+                android:id="@+id/nameInputCtn">
+                <TextView
+                    android:id="@+id/nameSiteDis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/custom_input"
+                    android:hint="Name"
+                    android:padding="10dp" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/capacityInputCtn"
+                android:layout_marginBottom="15dp"
+                android:layout_below="@+id/nameInputCtn"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/capacitySiteDis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/custom_input"
+                    android:hint="Max Capacity:"
+                    android:padding="10dp" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/descriptionInputCtn"
+                android:layout_marginBottom="15dp"
+                android:layout_below="@+id/capacityInputCtn"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/descriptionDis"
+                    android:hint="Description"
+                    android:background="@drawable/custom_input"
+                    android:padding="30dp"/>
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/addressCtn"
+                android:layout_below="@+id/descriptionInputCtn"
+                android:layout_marginBottom="15dp"
+
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/custom_input"
+                    android:hint="Address: "
+                    android:padding="20dp"
+                    android:id="@+id/addressTextView"/>
+                <ViewStub
+                    android:id="@+id/stub_map"
+                    android:inflatedId="@+id/panel_map"
+                    android:layout="@layout/confirmation_map"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:layout_gravity="bottom" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_below="@+id/addressCtn"
+                android:id="@+id/imageCtn"
+                >
+                <ImageView
+                    android:id="@+id/siteImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_alignParentTop="true"
+                    android:scaleType="fitXY"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/custom_input"
+                    android:src="@drawable/ic_add_photo" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/buttonCtn"
+                android:orientation="horizontal"
+                android:layout_below="@id/imageCtn"
+                >
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="wrap_content"
+                    android:layout_height="300dp"
+                    android:id="@+id/volunteerList"/>
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </ScrollView>
+</RelativeLayout>
